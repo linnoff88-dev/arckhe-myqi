@@ -36,12 +36,12 @@ export default function BrandHeader({ compact = false }: Props) {
         <strong style={{ color: 'var(--text)', fontSize: 20 }}>MyQI</strong>
         <span className="muted" style={{ fontSize: 14 }}>·</span>
         <a
-          href="https://inema.club"
+          href="https://ARCKHÉ AI"
           target="_blank"
           rel="noopener noreferrer"
           style={{ color: 'var(--accent)', fontWeight: 700, letterSpacing: 0.5, fontSize: 14 }}
         >
-          INEMA.CLUB
+          ARCKHÉ AI
         </a>
       </Link>
       <VisitCounter />

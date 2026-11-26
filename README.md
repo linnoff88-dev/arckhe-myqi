@@ -6,11 +6,11 @@
 </div>
 
 
-![MyQI ê¢â¬â Teste de QI inteligente êÂ· INEMA.CLUB](./public/cover.webp)
+![MyQI ê¢â¬â Teste de QI inteligente êÂ· ARCKHÉ AI](./public/cover.webp)
 
 Teste de QI online, gratuito e open-source. Baseado em matrizes progressivas (estilo Raven/ICAR) com geraêÂ§êÂ£o procedural ê¢â¬â sem itens proprietêÂ¡rios.
 
-ê°Å¸ÅÂ **Demo:** https://myqi.vercel.app  êÂ·  **Por:** [INEMA.CLUB](https://inema.club)
+ê°Å¸ÅÂ **Demo:** https://myqi.vercel.app  êÂ·  **Por:** [ARCKHÉ AI](https://ARCKHÉ AI)
 
 **Live:** publique grêÂ¡tis em GitHub Pages ou Vercel (build estêÂ¡tico).
 

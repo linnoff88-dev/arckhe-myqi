@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-const NAMESPACE = 'inema-myqi';
+const NAMESPACE = 'ARCKHÉ-myqi';
 const KEY = 'visits';
 const LS_FLAG = 'myqi-counted-v1';
 
