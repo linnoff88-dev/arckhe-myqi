@@ -53,7 +53,7 @@ export default function Result() {
         <div className="card mb-4">
           <h1 className="title mb-2">Resultado MyQI · {version.toUpperCase()}</h1>
           <p className="muted">
-            Perfil: {profile} · Idade: {user.age} · Duração: {Math.floor(totalTime / 60)}min {totalTime % 60}s
+            Perfil: {profile} · Idade: {user.age} · Duraçêo: {Math.floor(totalTime / 60)}min {totalTime % 60}s
             {version === 'v2' && tabBlurs > 0 && (
               <> · <span style={{ color: 'var(--warn)' }}>{tabBlurs} perda(s) de foco</span></>
             )}
@@ -67,7 +67,7 @@ export default function Result() {
               <div style={{ fontSize: 72, fontWeight: 900, lineHeight: 1 }}>{result.iq}</div>
               <div className="muted">IC 95%: {result.iqCI[0]} — {result.iqCI[1]}</div>
               <div className="mt-3 text-lg font-semibold">{result.band}</div>
-              <div className="muted">Percentil: você está acima de ~{result.percentile}% da população</div>
+              <div className="muted">Percentil: você está acima de ~{result.percentile}% da populaçêo</div>
             </>
           ) : (
             <>
@@ -118,10 +118,10 @@ export default function Result() {
         </div>
 
         <div className="card mb-4">
-          <h2 className="font-semibold mb-2">Mapa de tempo por questão</h2>
+          <h2 className="font-semibold mb-2">Mapa de tempo por questêo</h2>
           <TimeHeatmap answers={answers} avgTimeMs={result.avgTimeMs} />
           <div className="muted text-sm mt-3">
-            Tempo médio por questão: <strong>{(result.avgTimeMs / 1000).toFixed(1)}s</strong> ·
+            Tempo médio por questêo: <strong>{(result.avgTimeMs / 1000).toFixed(1)}s</strong> ·
             Timeouts: <strong>{result.timeouts}</strong> ·
             Questões com tempo elevado: <strong>{result.slowItems.length}</strong>
           </div>
@@ -136,7 +136,7 @@ export default function Result() {
 
         <div className="card mb-4 text-sm muted">
           <strong>Importante:</strong> estimativa baseada em itens estilo Raven/ICAR.
-          Não substitui avaliação psicométrica profissional (WAIS-IV, WISC-V).
+          Nêo substitui avaliaçêo psicométrica profissional (WAIS-IV, WISC-V).
           Fatores como fadiga, ambiente e familiaridade com testes influenciam o resultado.
         </div>
       </div>
@@ -146,7 +146,7 @@ export default function Result() {
         return (
           <div className="max-w-4xl mx-auto mt-4">
             <div className="card" style={{ background: 'rgba(91,124,250,0.10)' }}>
-              <h3 className="font-semibold mb-1">💡 Recomendação de treino</h3>
+              <h3 className="font-semibold mb-1">💡 Recomendaçêo de treino</h3>
               <p className="muted text-sm mb-3">
                 Seu menor score foi em <strong>{SUBTEST_LABEL[weakest.kind]}</strong> ({weakest.iq}).
                 Praticar este tipo de raciocínio melhora teu desempenho em testes similares.

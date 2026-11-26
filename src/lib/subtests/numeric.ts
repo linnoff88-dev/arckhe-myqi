@@ -14,14 +14,14 @@ const arithmetic: SeriesGen = (r) => {
   const start = Math.floor(r() * 10) + 1;
   const step = Math.floor(r() * 6) + 2;
   const series = Array.from({ length: 5 }, (_, i) => start + i * step);
-  return { series, answer: start + 5 * step, rule: 'progressão aritmética', difficulty: -1.5 };
+  return { series, answer: start + 5 * step, rule: 'progressêo aritmética', difficulty: -1.5 };
 };
 
 const geometric: SeriesGen = (r) => {
   const start = Math.floor(r() * 3) + 2;
   const ratio = Math.floor(r() * 2) + 2;
   const series = Array.from({ length: 5 }, (_, i) => start * Math.pow(ratio, i));
-  return { series, answer: start * Math.pow(ratio, 5), rule: 'progressão geométrica', difficulty: 0 };
+  return { series, answer: start * Math.pow(ratio, 5), rule: 'progressêo geométrica', difficulty: 0 };
 };
 
 const fibonacciLike: SeriesGen = (r) => {

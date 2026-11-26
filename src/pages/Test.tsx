@@ -146,18 +146,18 @@ function kindKidsInstruction(k: string): string {
     matrix: 'Olhe as formas e descubra qual peça falta no quebra-cabeça!',
     verbal: 'Veja como as primeiras palavras combinam e ache a palavra certa!',
     numeric: 'Descubra o próximo número da sequência mágica!',
-    rotation: 'Encontre a forma que é só uma versão girada — sem ser invertida!',
+    rotation: 'Encontre a forma que é só uma versêo girada — sem ser invertida!',
     memory: 'Vou mostrar números rapidinho. Depois você digita de trás pra frente!',
   }[k] || '';
 }
 
 function instructions(kind: string): string {
   switch (kind) {
-    case 'matrix': return 'Encontre o padrão nas 8 células e escolha a peça que completa a matriz.';
-    case 'verbal': return 'Identifique a relação entre o primeiro par e aplique a mesma relação ao segundo termo.';
+    case 'matrix': return 'Encontre o padrêo nas 8 células e escolha a peça que completa a matriz.';
+    case 'verbal': return 'Identifique a relaçêo entre o primeiro par e aplique a mesma relaçêo ao segundo termo.';
     case 'numeric': return 'Descubra a regra que gera a sequência e indique o próximo número.';
-    case 'rotation': return 'Compare a forma original e identifique qual alternativa é apenas uma rotação dela (não um espelho).';
-    case 'memory': return 'Os dígitos aparecerão um a um. Após o último, digite-os em ordem inversa.';
+    case 'rotation': return 'Compare a forma original e identifique qual alternativa é apenas uma rotaçêo dela (nêo um espelho).';
+    case 'memory': return 'Os dígitos aparecerêo um a um. Após o último, digite-os em ordem inversa.';
     default: return '';
   }
 }

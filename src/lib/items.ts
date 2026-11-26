@@ -84,7 +84,7 @@ const ruleXor: RuleFn = (r) => {
       matrix.push({ shape: s, color: c, count: 1, rotation: 0, filled: true });
     }
   }
-  return { matrix, rule: 'Distribuição-de-três: 3 formas e 3 cores, cada uma aparece uma vez por linha.', difficulty: 0.5 };
+  return { matrix, rule: 'Distribuiçêo-de-três: 3 formas e 3 cores, cada uma aparece uma vez por linha.', difficulty: 0.5 };
 };
 
 const ruleRotation: RuleFn = (r) => {
@@ -102,7 +102,7 @@ const ruleRotation: RuleFn = (r) => {
       });
     }
   }
-  return { matrix, rule: 'Rotação progressiva de 45° célula a célula.', difficulty: 0.0 };
+  return { matrix, rule: 'Rotaçêo progressiva de 45° célula a célula.', difficulty: 0.0 };
 };
 
 const ruleFilledCount: RuleFn = (r) => {
@@ -120,7 +120,7 @@ const ruleFilledCount: RuleFn = (r) => {
       });
     }
   }
-  return { matrix, rule: 'Quantidade segue padrão diagonal; preenchimento alterna par/ímpar.', difficulty: 1.2 };
+  return { matrix, rule: 'Quantidade segue padrêo diagonal; preenchimento alterna par/ímpar.', difficulty: 1.2 };
 };
 
 const ruleAndCombined: RuleFn = (r) => {

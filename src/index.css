@@ -176,7 +176,7 @@ select.input option { color: #111; background: #fff; }
 .subtest-frame > .card:last-child > .flex:last-child { margin-top: auto; }
 .subtest-frame .action-row { margin-top: auto; }
 
-/* Slot fixo do reveal (não mexe layout quando aparece resposta) */
+/* Slot fixo do reveal (nêo mexe layout quando aparece resposta) */
 .reveal-slot {
   min-height: 140px;
   display: flex;
@@ -185,7 +185,7 @@ select.input option { color: #111; background: #fff; }
 }
 .reveal-slot:empty { visibility: hidden; }
 
-/* Padronização visual das opções */
+/* Padronizaçêo visual das opções */
 .opt-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 480px; margin: 0 auto; }
 .opt-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; max-width: 480px; margin: 0 auto; }
 .opt-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; max-width: 480px; margin: 0 auto; }

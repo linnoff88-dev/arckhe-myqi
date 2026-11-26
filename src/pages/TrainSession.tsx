@@ -214,7 +214,7 @@ export default function TrainSession() {
         </div>
 
         <p className="muted text-xs mt-4 text-center" data-keep>
-          Itens são gerados aleatoriamente. Você pode voltar pra revisar exercícios anteriores.
+          Itens sêo gerados aleatoriamente. Você pode voltar pra revisar exercícios anteriores.
         </p>
       </div>
     </div>

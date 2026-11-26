@@ -24,7 +24,7 @@ export default function Learn() {
             inconsistente.
           </p>
           <p>
-            <strong>Em crianças:</strong> ambiente faz diferença enorme. Cada ano extra de educação formal
+            <strong>Em crianças:</strong> ambiente faz diferença enorme. Cada ano extra de educaçêo formal
             adiciona ~1–5 pontos de QI medido (Ritchie & Tucker-Drob, 2018).
           </p>
         </div>
@@ -36,32 +36,32 @@ export default function Learn() {
             séries e analogias, você passa a reconhecer regras clássicas instantaneamente.
           </p>
           <p>
-            Isso não é "trapaça" — é exatamente o tipo de raciocínio que vestibulares, concursos públicos e
+            Isso nêo é "trapaça" — é exatamente o tipo de raciocínio que vestibulares, concursos públicos e
             processos seletivos avaliam. Quem treinou tem vantagem real nessas situações.
           </p>
         </div>
 
         <div className="card mb-4">
-          <h2 className="font-semibold text-lg mb-2">3. O que SIM melhora a cognição geral</h2>
+          <h2 className="font-semibold text-lg mb-2">3. O que SIM melhora a cogniçêo geral</h2>
           <ul className="space-y-2">
-            <li>🛌 <strong>Sono regular (7–9h)</strong> — privação aguda derruba 5–10 pts de QI mensurado.</li>
+            <li>🛌 <strong>Sono regular (7–9h)</strong> — privaçêo aguda derruba 5–10 pts de QI mensurado.</li>
             <li>🏃 <strong>Exercício aeróbico</strong> — aumenta BDNF, melhora volume do hipocampo, ganhos cognitivos documentados.</li>
             <li>📚 <strong>Leitura ampla e variada</strong> — fortalece inteligência cristalizada (vocabulário, conhecimento). Esse componente do QI <em>melhora</em> ao longo da vida.</li>
-            <li>🧩 <strong>Resolver problemas difíceis</strong> — xadrez, programação, matemática, lógica. Treina raciocínios transferíveis.</li>
+            <li>🧩 <strong>Resolver problemas difíceis</strong> — xadrez, programaçêo, matemática, lógica. Treina raciocínios transferíveis.</li>
             <li>🎻 <strong>Aprender línguas e instrumentos</strong> — plasticidade cerebral, controle executivo.</li>
-            <li>🥗 <strong>Nutrição básica</strong> — ômega-3, ferro, B12. Deficiências derrubam desempenho.</li>
-            <li>🚫 <strong>Evitar álcool pesado e drogas</strong> — efeito cumulativo na cognição.</li>
-            <li>🧘 <strong>Reduzir estresse crônico</strong> — cortisol prolongado atrapalha memória e atenção.</li>
+            <li>🥗 <strong>Nutriçêo básica</strong> — ômega-3, ferro, B12. Deficiências derrubam desempenho.</li>
+            <li>🚫 <strong>Evitar álcool pesado e drogas</strong> — efeito cumulativo na cogniçêo.</li>
+            <li>🧘 <strong>Reduzir estresse crônico</strong> — cortisol prolongado atrapalha memória e atençêo.</li>
           </ul>
         </div>
 
         <div className="card mb-4">
-          <h2 className="font-semibold text-lg mb-2">4. O que NÃO funciona (apesar do marketing)</h2>
+          <h2 className="font-semibold text-lg mb-2">4. O que NêO funciona (apesar do marketing)</h2>
           <ul className="space-y-2 muted">
             <li>❌ Apps de "brain training" genéricos (Lumosity etc.) — FTC multou em 2016 por propaganda enganosa.</li>
             <li>❌ Suplementos "nootrópicos" milagrosos — sem evidência sólida pra ganhos sustentáveis.</li>
             <li>❌ Música clássica enquanto estuda ("efeito Mozart") — mito refutado.</li>
-            <li>❌ Métodos de leitura dinâmica extremos — comprometem compreensão.</li>
+            <li>❌ Métodos de leitura dinâmica extremos — comprometem compreensêo.</li>
           </ul>
         </div>
 
@@ -70,8 +70,8 @@ export default function Learn() {
           <ol className="space-y-2 list-decimal pl-5">
             <li><strong>Diário:</strong> 7–9h de sono, 30min de movimento, 20min de leitura.</li>
             <li><strong>Semanal:</strong> 3 sessões de 15–20min de treino de raciocínio (use o Modo Treino do MyQI).</li>
-            <li><strong>Mensal:</strong> aprender algo novo difícil — uma linguagem de programação, um idioma, um instrumento.</li>
-            <li><strong>Anual:</strong> ler 12+ livros de áreas variadas (ciência, ficção, história).</li>
+            <li><strong>Mensal:</strong> aprender algo novo difícil — uma linguagem de programaçêo, um idioma, um instrumento.</li>
+            <li><strong>Anual:</strong> ler 12+ livros de áreas variadas (ciência, ficçêo, história).</li>
           </ol>
         </div>
 

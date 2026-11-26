@@ -1,7 +1,7 @@
 import type { BatteryItem } from '../battery';
 
-// Cada item: uma forma assimétrica (sequência de pontos). 4 candidatos: alguns são
-// rotações puras, outros são espelhos (mirror). Tarefa: escolher a rotação verdadeira.
+// Cada item: uma forma assimétrica (sequência de pontos). 4 candidatos: alguns sêo
+// rotações puras, outros sêo espelhos (mirror). Tarefa: escolher a rotaçêo verdadeira.
 
 function rng(seed: number) {
   let s = seed >>> 0;
@@ -12,7 +12,7 @@ function rng(seed: number) {
 }
 
 function randomPolygon(r: () => number): [number, number][] {
-  // L-shape ou F-shape com leve variação — base 100x100
+  // L-shape ou F-shape com leve variaçêo — base 100x100
   const variants: [number, number][][] = [
     [[10, 10], [60, 10], [60, 35], [35, 35], [35, 85], [10, 85]], // L
     [[10, 10], [70, 10], [70, 30], [35, 30], [35, 50], [60, 50], [60, 70], [35, 70], [35, 90], [10, 90]], // F-like
@@ -43,7 +43,7 @@ export function genRotation(seed: number, count: number): BatteryItem[] {
     const base = randomPolygon(r);
     const correctAngle = angles[Math.floor(r() * angles.length)];
     const correct = rotate(base, correctAngle);
-    // 3 distratores: rotação + espelho com ângulos diferentes
+    // 3 distratores: rotaçêo + espelho com ângulos diferentes
     const otherAngles = angles.filter((a) => a !== correctAngle).sort(() => r() - 0.5);
     const distractors = [
       mirror(rotate(base, otherAngles[0])),

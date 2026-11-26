@@ -61,12 +61,12 @@ export default function Home() {
         <p className="muted mb-6">
           Teste de raciocínio estilo Raven/ICAR. Estimativa de QI com relatório completo.
           <br />
-          <strong>Não substitui</strong> avaliação psicométrica profissional (WAIS-IV, WISC-V).
+          <strong>Nêo substitui</strong> avaliaçêo psicométrica profissional (WAIS-IV, WISC-V).
         </p>
 
         <div className="grid gap-4">
           <div>
-            <label className="block mb-2 font-semibold">Versão do teste</label>
+            <label className="block mb-2 font-semibold">Versêo do teste</label>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               <button
                 onClick={() => setVersionLocal('v1')}
@@ -121,19 +121,19 @@ export default function Home() {
                 <option value="med">Médio</option>
                 <option value="sup_inc">Superior incompleto</option>
                 <option value="sup">Superior</option>
-                <option value="pos">Pós-graduação</option>
+                <option value="pos">Pós-graduaçêo</option>
               </select>
             </div>
           </div>
 
           <label className="flex items-start gap-2 text-sm muted">
             <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} className="mt-1" />
-            <span>Aceito que meus resultados sejam usados de forma <strong>anônima</strong> para calibração dos itens.</span>
+            <span>Aceito que meus resultados sejam usados de forma <strong>anônima</strong> para calibraçêo dos itens.</span>
           </label>
 
           {version === 'v2' && (
             <div className="text-xs muted" style={{ background: 'rgba(124,91,250,0.08)', padding: 10, borderRadius: 10 }}>
-              <strong>V2 anti-cheat:</strong> mudanças de aba e perdas de foco são contadas e exibidas no relatório.
+              <strong>V2 anti-cheat:</strong> mudanças de aba e perdas de foco sêo contadas e exibidas no relatório.
               Recomenda-se fazer em ambiente calmo, sem interrupções.
             </div>
           )}

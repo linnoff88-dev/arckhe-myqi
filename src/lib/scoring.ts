@@ -32,9 +32,9 @@ function phi(z: number): number {
 }
 
 function band(iq: number): string {
-  if (iq < 70) return 'Abaixo da média (avaliação clínica recomendada)';
+  if (iq < 70) return 'Abaixo da média (avaliaçêo clínica recomendada)';
   if (iq < 85) return 'Faixa abaixo da média';
-  if (iq < 115) return 'Faixa média (típica da população)';
+  if (iq < 115) return 'Faixa média (típica da populaçêo)';
   if (iq < 130) return 'Acima da média';
   if (iq < 145) return 'Superior';
   return 'Muito superior';

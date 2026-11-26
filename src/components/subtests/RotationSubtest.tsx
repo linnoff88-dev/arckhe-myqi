@@ -57,7 +57,7 @@ export default function RotationSubtest({ item, onAnswer, softTimeMs, locked = f
   return (
     <>
       <div className="card mb-4">
-        {!locked && <p className="muted text-sm mb-2">Rotação Mental · ⏱ {(elapsed / 1000).toFixed(0)}s {elapsed > softTimeMs && '· tempo elevado'}</p>}
+        {!locked && <p className="muted text-sm mb-2">Rotaçêo Mental · ⏱ {(elapsed / 1000).toFixed(0)}s {elapsed > softTimeMs && '· tempo elevado'}</p>}
         <p className="muted mb-3">Qual das alternativas é a forma original <strong>rotacionada</strong> (sem espelhamento)?</p>
         <div style={{ width: 160, margin: '0 auto' }}>
           <div className="option-cell" style={{ cursor: 'default' }}>

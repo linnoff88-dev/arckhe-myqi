@@ -6,10 +6,10 @@ import BrandHeader from '../components/BrandHeader';
 const KINDS: SubtestKind[] = ['matrix', 'verbal', 'numeric', 'rotation', 'memory'];
 
 const DESCRIPTIONS: Record<SubtestKind, string> = {
-  matrix: 'Matrizes 3×3 — encontre o padrão entre formas, cores e quantidades.',
-  verbal: 'Analogias verbais — descubra a relação entre palavras.',
+  matrix: 'Matrizes 3×3 — encontre o padrêo entre formas, cores e quantidades.',
+  verbal: 'Analogias verbais — descubra a relaçêo entre palavras.',
   numeric: 'Séries numéricas — identifique a regra (aritmética, geométrica, Fibonacci, etc.).',
-  rotation: 'Rotação mental — distinga rotações puras de espelhamentos.',
+  rotation: 'Rotaçêo mental — distinga rotações puras de espelhamentos.',
   memory: 'Memória de trabalho — repita dígitos em ordem inversa.',
 };
 
@@ -28,7 +28,7 @@ export default function Train() {
           </p>
           <p className="muted text-sm mt-3">
             <strong>Importante:</strong> treinar melhora teu <em>desempenho em testes</em> e desenvolve
-            raciocínios úteis, mas <strong>não</strong> aumenta diretamente o "QI real" (fator g).
+            raciocínios úteis, mas <strong>nêo</strong> aumenta diretamente o "QI real" (fator g).
             <Link to="/melhorar" style={{ color: 'var(--accent)', marginLeft: 6 }}>Entenda como melhorar →</Link>
           </p>
         </div>

@@ -32,7 +32,7 @@ export default function KidsHeader({ current, total, correct = 0 }: Props) {
             {current < total ? ENCOURAGE[current % ENCOURAGE.length] : 'Você terminou! 🏆'}
           </div>
           <div style={{ color: 'var(--muted)', fontSize: 14 }}>
-            Questão {current + 1} de {total}
+            Questêo {current + 1} de {total}
           </div>
         </div>
         <div style={{ display: 'flex', gap: 2, fontSize: 24 }}>
