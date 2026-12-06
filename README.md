@@ -6,7 +6,7 @@
 
 Teste de QI online, gratuito e open-source. Baseado em matrizes progressivas (estilo Raven/ICAR) com geração procedural — sem itens proprietários.
 
-🌐 **Demo:** https://myqi.vercel.app  ·  **Por:** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-myqi)
+🌐 **Demo:** https://myqi.vercel.app  ·  **Por:** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-myqi/)
 
 **Live:** publique grátis em GitHub Pages ou Vercel (build estático).
 
